@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>All About Ungrateful People — Signs, Why, & How to Handle Them</title>
+  <meta name="description" content="A practical, compassionate guide about ungrateful people: traits, causes, strategies to respond, a short interactive quiz, and reflective tools." />
+
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#98a0b4;
+      --accent:#7bd389;
+      --accent-2:#7cc7ff;
+      --glass: rgba(255,255,255,0.03);
+      --radius:12px;
+      --maxwidth:980px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:
+        radial-gradient(800px 400px at 10% 10%, rgba(124,200,255,0.03), transparent 8%),
+        radial-gradient(600px 300px at 90% 90%, rgba(123,211,137,0.02), transparent 6%),
+        linear-gradient(180deg,var(--bg), #07101a 60%);
+      color:#e6eef8;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:32px 20px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:24px;
+    }
+
+    .wrap{
+      width:100%;
+      max-width:var(--maxwidth);
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:16px;
+      padding:28px;
+      box-shadow: 0 8px 30px rgba(2,6,23,0.6), inset 0 1px 0 rgba(255,255,255,0.02);
+      border: 1px solid rgba(255,255,255,0.03);
+    }
+
+    header{
+      display:flex;
+      gap:18px;
+      align-items:center;
+      justify-content:space-between;
+      flex-wrap:wrap;
+    }
+    .title {
+      display:flex;
+      gap:14px;
+      align-items:center;
+    }
+    .logo{
+      width:72px;height:72px;border-radius:14px;
+      background: linear-gradient(135deg,var(--accent),var(--accent-2));
+      display:flex;align-items:center;justify-content:center;
+      box-shadow: 0 6px 20px rgba(124,200,255,0.08);
+      font-weight:700;color:#04202a;font-size:28px;
+    }
+    h1{margin:0;font-size:1.4rem;letter-spacing:-0.5px}
+    p.lead{margin:0;color:var(--muted);max-width:56ch}
+
+    main{
+      display:grid;
+      grid-template-columns: 1fr 360px;
+      gap:20px;
+      margin-top:20px;
+    }
+
+    /* Left column content */
+    .content{
+      background:var(--card);
+      padding:18px;
+      border-radius:12px;
+      border:1px solid rgba(255,255,255,0.02);
+      line-height:1.55;
+    }
+    .section{margin-bottom:18px}
+    .section h2{margin:0 0 8px 0;font-size:1.05rem}
+    .muted{color:var(--muted);font-size:0.95rem}
+
+    .traits{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+      gap:12px;margin-top:10px;
+    }
+    .trait{
+      background:var(--glass);
+      padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.02);
+      font-size:0.95rem;
+    }
+
+    /* Right column */
+    aside{
+      display:flex;flex-direction:column;gap:12px;
+      align-items:stretch;
+    }
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02));
+      padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,0.02);
+    }
+
+    /* Quote slider */
+    .quote{
+      min-height:84px;display:flex;flex-direction:column;justify-content:center;
+      padding:10px;
+      font-style:italic;
+    }
+    .quote small{display:block;margin-top:8px;color:var(--muted);font-style:normal}
+
+    /* Quiz */
+    .quiz .q{margin-bottom:10px}
+    .quiz label{display:block;margin-bottom:8px}
+    .answers{display:flex;gap:8px;flex-wrap:wrap}
+    button, .btn{
+      cursor:pointer;
+      border:0;padding:10px 12px;border-radius:10px;background:rgba(255,255,255,0.03);
+      color:inherit;font-weight:600;
+      transition:all .18s ease;
+    }
+    button:hover, .btn:hover{transform:translateY(-2px)}
+    .btn-primary{
+      background:linear-gradient(90deg,var(--accent),var(--accent-2));
+      color:#022025;
+      box-shadow:0 8px 20px rgba(47,128,255,0.06);
+    }
+    .result{
+      margin-top:12px;padding:10px;border-radius:10px;background:rgba(0,0,0,0.25);
+      color:var(--accent-2);
+    }
+
+    /* Footer */
+    footer{margin-top:18px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .tiny{font-size:0.85rem;color:var(--muted)}
+
+    /* Responsive */
+    @media (max-width:900px){
+      main{grid-template-columns:1fr}
+      aside{order:-1}
+    }
+
+    /* subtle focus styles */
+    :focus{outline:3px solid rgba(124,200,255,0.12);outline-offset:3px;border-radius:8px}
+    a{color:var(--accent-2);text-decoration:none}
+    .tag{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.02);font-weight:600;font-size:0.85rem}
+  </style>
+</head>
+<body>
+  <div class="wrap" role="main">
+    <header>
+      <div class="title">
+        <div class="logo" aria-hidden="true">UG</div>
+        <div>
+          <h1>All About Ungrateful People</h1>
+          <p class="lead">Practical signs, likely causes, and clear strategies to respond — with empathy when appropriate and firm boundaries when needed.</p>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:10px;align-items:center">
+        <div class="tag" aria-hidden="true">Behavior guide</div>
+        <button class="btn" id="openJournal" title="Open quick gratitude journal">📝 Gratitude mini-journal</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="content" aria-labelledby="about-heading">
+        <div class="section" id="about-heading">
+          <h2>What we mean by "ungrateful"</h2>
+          <p class="muted">Ungrateful people are those who regularly fail to acknowledge kindness, minimize others' efforts, or react with entitlement. Important: the word describes a pattern of behavior — not a diagnosis. People can be ungrateful sometimes without being unkind overall.</p>
+        </div>
+
+        <div class="section">
+          <h2>Common traits</h2>
+          <div class="traits" role="list">
+            <div class="trait" role="listitem"><strong>Entitlement</strong><div class="muted">Feels owed rather than appreciative.</div></div>
+            <div class="trait" role="listitem"><strong>Minimizing</strong><div class="muted">Downplays others' help or sacrifices.</div></div>
+            <div class="trait" role="listitem"><strong>Quick to criticize</strong><div class="muted">Focuses on flaws instead of positives.</div></div>
+            <div class="trait" role="listitem"><strong>Comparisons</strong><div class="muted">Constantly measures favors against perceived slights.</div></div>
+            <div class="trait" role="listitem"><strong>Short memory</strong><div class="muted">Forgets past kindness when convenient.</div></div>
+            <div class="trait" role="listitem"><strong>Conditional warmth</strong><div class="muted">Appreciation is transactional.</div></div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Why people act ungrateful</h2>
+          <ul class="muted">
+            <li><strong>Different expectations:</strong> Cultural, familial, and personal expectations change how gratitude is expressed.</li>
+            <li><strong>Insecurity and scarcity mindset:</strong> Feeling there's never enough pushes people to hoard praise and attention.</li>
+            <li><strong>Lack of awareness:</strong> Some people simply haven't practiced noticing efforts made for them.</li>
+            <li><strong>Learned behavior:</strong> Patterns from parenting or peer groups can normalize ingratitude.</li>
+            <li><strong>Stress or mental health:</strong> Depression, anxiety, or chronic stress can reduce someone's ability to be present and thankful.</li>
+          </ul>
+        </div>
+
+        <div class="section">
+          <h2>How to respond — practical strategies</h2>
+          <ol class="muted">
+            <li><strong>Pause and assess:</strong> Is this a one-off or a pattern?</li>
+            <li><strong>Model gratitude:</strong> Use "I noticed" and "thank you" to show the language of appreciation.</li>
+            <li><strong>Set boundaries:</strong> If someone repeatedly takes advantage, protect your time and resources.</li>
+            <li><strong>Ask clarifying questions:</strong> "I gave X; I expected Y — can you tell me what you need?"</li>
+            <li><strong>Limit exposure:</strong> For emotionally draining people, reduce interactions or shift to neutral topics.</li>
+            <li><strong>Offer perspective (when safe):</strong> Gently point out the effort involved; some people respond to concrete examples.</li>
+            <li><strong>Choose your compassion level:</strong> Empathy is optional — use it where it helps, not where it enables harm.</li>
+          </ol>
+        </div>
+
+        <div class="section" id="quiz-section">
+          <h2>Quick quiz — How likely are you to be frustrated by someone who's ungrateful?</h2>
+          <div class="quiz">
+            <div class="q">
+              <label for="q1">1) You give time or help. The other person says "thanks" once then later complains you "didn't do enough". You feel:</label>
+              <select id="q1" aria-label="Question 1">
+                <option value="0">Not bothered</option>
+                <option value="1">A bit annoyed</option>
+                <option value="2">Hurt</option>
+                <option value="3">Very upset</option>
+              </select>
+            </div>
+            <div class="q">
+              <label for="q2">2) When someone doesn't notice your effort, you usually:</label>
+              <select id="q2">
+                <option value="0">Let it go</option>
+                <option value="1">Talk to them later</option>
+                <option value="2">Call them out</option>
+                <option value="3">Withdraw</option>
+              </select>
+            </div>
+
+            <div style="display:flex;gap:8px;align-items:center;margin-top:8px;">
+              <button id="submitQuiz" class="btn btn-primary" aria-controls="quizResult">See result</button>
+              <div id="quizResult" class="result" role="status" aria-live="polite" style="display:none"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>When to walk away</h2>
+          <p class="muted">If repeated ingratitude is accompanied by disrespect, manipulation, or emotional harm — leaving or reducing contact is healthy. Your time, boundaries, and kindness are not obligations to be exploited.</p>
+        </div>
+      </section>
+
+      <aside aria-label="Sidebar">
+        <div class="card" aria-live="polite">
+          <h3 style="margin:0 0 6px 0">Quotes</h3>
+          <div id="quoteBox" class="quote">"Ungrateful people seldom remember the favors they received — but never forget the ones they think were owed."<small id="quoteAuthor">— Anonymous</small></div>
+          <div style="display:flex;gap:8px;margin-top:10px">
+            <button class="btn" id="prevQuote" title="Previous quote" aria-label="Previous quote">◀</button>
+            <button class="btn" id="nextQuote" title="Next quote" aria-label="Next quote">▶</button>
+            <button class="btn" id="randomQuote" title="Random quote">🔀</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin:0 0 6px 0">Quick checklist</h3>
+          <ul class="muted" style="padding-left:18px;margin:0">
+            <li>Is it a pattern? ✅</li>
+            <li>Did you communicate expectations? ✅</li>
+            <li>Can you set a boundary? ✅</li>
+            <li>Do you need distance? ✅</li>
+          </ul>
+        </div>
+
+        <div class="card" id="helpCard" aria-hidden="false">
+          <h3 style="margin:0 0 6px 0">Need a script?</h3>
+          <div class="muted" style="font-size:0.95rem;margin-bottom:8px">
+            Use this short line when someone minimizes your effort:
+            <blockquote style="margin:8px 0;padding:10px;border-left:4px solid rgba(255,255,255,0.03);font-style:normal">"I put time into this. It matters to me that you noticed — can we talk about how to make this feel fair?"</blockquote>
+          </div>
+          <button class="btn" id="copyScript">Copy script</button>
+        </div>
+
+      </aside>
+    </main>
+
+    <footer>
+      <div class="tiny">Made with empathy • <strong>Ungrateful People</strong> guide</div>
+      <div style="display:flex;gap:8px">
+        <button class="btn" id="shareBtn" title="Share">Share</button>
+        <button class="btn" id="printBtn" title="Print page">Print</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Gratitude modal (hidden) -->
+  <div id="journalModal" role="dialog" aria-modal="true" aria-hidden="true" style="display:none;position:fixed;inset:0;background:rgba(2,6,23,0.6);backdrop-filter:blur(4px);align-items:center;justify-content:center;padding:20px;z-index:9999">
+    <div style="width:100%;max-width:700px;background:linear-gradient(180deg,#081018,#07121a);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <h3 style="margin:0">Gratitude mini-journal</h3>
+        <button class="btn" id="closeJournal" aria-label="Close gratitude journal">✕</button>
+      </div>
+      <p class="muted">Write 1–3 small things you're grateful for — building the habit helps reduce frustration with others.</p>
+      <textarea id="journalText" rows="5" style="width:100%;padding:10px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.03);color:inherit"></textarea>
+      <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:8px">
+        <button class="btn" id="saveJournal">Save</button>
+        <button class="btn" id="clearJournal">Clear</button>
+      </div>
+      <div id="journalSaved" class="muted" style="margin-top:8px;display:none">Saved locally (this page only).</div>
+    </div>
+  </div>
+
+  <script>
+    // Quotes data
+    const quotes = [
+      {q: "Gratitude is the memory of the heart — and ungratefulness is a forgetful heart.", a: "Unknown"},
+      {q: "Ungrateful people will always find fault with the generosity they receive.", a: "Proverb"},
+      {q: "Sometimes the bravest thing is to stop expecting gratitude and keep doing what's right.", a: "Anonymous"},
+      {q: "Don't let someone else's ingratitude change your kindness into obligation.", a: "—"},
+      {q: "Recognize effort where it's given; don't wait for gratitude to validate it.", a: "Practical Wisdom"}
+    ];
+    let qIndex = 0;
+    const quoteBox = document.getElementById('quoteBox');
+    const quoteAuthor = document.getElementById('quoteAuthor');
+
+    function showQuote(i){
+      const item = quotes[i % quotes.length];
+      quoteBox.textContent = '"' + item.q + '"';
+      quoteAuthor.textContent = '— ' + item.a;
+    }
+    document.getElementById('prevQuote').addEventListener('click', () => { qIndex = (qIndex - 1 + quotes.length) % quotes.length; showQuote(qIndex);});
+    document.getElementById('nextQuote').addEventListener('click', () => { qIndex = (qIndex + 1) % quotes.length; showQuote(qIndex);});
+    document.getElementById('randomQuote').addEventListener('click', () => { qIndex = Math.floor(Math.random()*quotes.length); showQuote(qIndex);});
+    showQuote(qIndex);
+
+    // Quiz logic
+    document.getElementById('submitQuiz').addEventListener('click', () => {
+      const v1 = Number(document.getElementById('q1').value || 0);
+      const v2 = Number(document.getElementById('q2').value || 0);
+      const score = v1 + v2; // 0..6
+      const resBox = document.getElementById('quizResult');
+      resBox.style.display = 'block';
+      if(score <= 1){
+        resBox.textContent = "You likely handle ungratefulness with calm — try modeling gratitude and small, clear boundaries.";
+      } else if(score <= 3){
+        resBox.textContent = "You feel bothered sometimes. Consider naming your expectations earlier and protecting your time.";
+      } else {
+        resBox.textContent = "You're strongly affected by ingratitude. Prioritize boundaries and reduce contact if it becomes hurtful.";
+      }
+    });
+
+    // Copy script
+    document.getElementById('copyScript').addEventListener('click', async () => {
+      const text = 'I put time into this. It matters to me that you noticed — can we talk about how to make this feel fair?';
+      try {
+        await navigator.clipboard.writeText(text);
+        const btn = document.getElementById('copyScript');
+        btn.textContent = 'Copied!';
+        setTimeout(()=> btn.textContent = 'Copy script', 1500);
+      } catch(e){
+        alert('Copy failed: ' + (e && e.message ? e.message : 'unknown'));
+      }
+    });
+
+    // Share and print
+    document.getElementById('printBtn').addEventListener('click', () => window.print());
+    document.getElementById('shareBtn').addEventListener('click', async () => {
+      const shareData = {title: document.title, text: 'Guide: How to handle ungrateful people', url: location.href};
+      if(navigator.share){
+        try{ await navigator.share(shareData); } catch(e){ /* user cancelled */ }
+      } else {
+        try {
+          await navigator.clipboard.writeText(location.href);
+          alert('Page URL copied to clipboard.');
+        } catch(e) {
+          alert('Share unavailable. Copy the URL manually.');
+        }
+      }
+    });
+
+    // Gratitude journal: store in localStorage
+    const journalModal = document.getElementById('journalModal');
+    const openJournal = document.getElementById('openJournal');
+    const closeJournal = document.getElementById('closeJournal');
+    const saveJournal = document.getElementById('saveJournal');
+    const clearJournal = document.getElementById('clearJournal');
+    const journalText = document.getElementById('journalText');
+    const journalSaved = document.getElementById('journalSaved');
+
+    openJournal.addEventListener('click', () => {
+      journalModal.style.display = 'flex';
+      journalModal.setAttribute('aria-hidden','false');
+      journalText.focus();
+      // load
+      journalText.value = localStorage.getItem('gratitudeNotes') || '';
+      journalSaved.style.display = journalText.value ? 'block' : 'none';
+    });
+    closeJournal.addEventListener('click', () => {
+      journalModal.style.display = 'none';
+      journalModal.setAttribute('aria-hidden','true');
+    });
+    saveJournal.addEventListener('click', () => {
+      localStorage.setItem('gratitudeNotes', journalText.value);
+      journalSaved.style.display = journalText.value ? 'block' : 'none';
+      journalSaved.textContent = 'Saved locally (this page only).';
+    });
+    clearJournal.addEventListener('click', () => {
+      journalText.value = '';
+      localStorage.removeItem('gratitudeNotes');
+      journalSaved.style.display = 'none';
+    });
+
+    // Close modal on ESC
+    window.addEventListener('keydown', (e) => {
+      if(e.key === 'Escape' && journalModal.style.display === 'flex'){
+        journalModal.style.display = 'none';
+        journalModal.setAttribute('aria-hidden','true');
+      }
+    });
+
+    // Accessible focus trap (basic) when modal open
+    document.addEventListener('focus', function(event){
+      if(journalModal.style.display === 'flex' && !journalModal.contains(event.target)){
+        event.stopPropagation();
+        journalText.focus();
+      }
+    }, true);
+
+    // Friendly note: no external data is collected; everything stays local.
+  </script>
+</body>
+</html>
